@@ -1,6 +1,6 @@
 # CPTS 121
 
-Programming assignments from CPTS 121 (Intro to C). Just the source, no VS junk.
+Programming assignments from CPTS 121 (Intro to C).
 
 - [PA1](PA1/) — basic equations in one file
 - [PA2](PA2/) — same equations, split into functions
